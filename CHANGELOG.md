@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.6](https://github.com/edgorman/blog.gorman.club/compare/v1.0.5...v1.0.6) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* **deps:** update ci-deps ([#383](https://github.com/edgorman/blog.gorman.club/issues/383)) ([6aff61e](https://github.com/edgorman/blog.gorman.club/commit/6aff61efa5568a483b361c06fb4db485654adf64))
+* **deps:** update frontend-deps ([#382](https://github.com/edgorman/blog.gorman.club/issues/382)) ([4eced89](https://github.com/edgorman/blog.gorman.club/commit/4eced890191ec958effa0423db5d413fc36bbafd))
+* **deps:** update renovatebot/github-action action to v48 ([#384](https://github.com/edgorman/blog.gorman.club/issues/384)) ([e74cbc4](https://github.com/edgorman/blog.gorman.club/commit/e74cbc47d1ebbca681f673199368abc5f4fb801b))
+
 ## [1.0.5](https://github.com/edgorman/blog.gorman.club/compare/v1.0.4...v1.0.5) (2026-11-25)
 
 

@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	cloud.google.com/go/firestore v1.29.2
 	github.com/getkin/kin-openapi v0.153.0
-	github.com/oapi-codegen/runtime v1.9.1
+	github.com/oapi-codegen/runtime v1.10.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.317.0
 	google.golang.org/grpc v1.85.0

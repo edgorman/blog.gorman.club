@@ -1,5 +1,5 @@
 terraform {
-  required_version = "1.17.2"
+  required_version = "1.17.3"
 
   required_providers {
     google = {
@@ -12,7 +12,7 @@ terraform {
     }
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "5.29.0"
+      version = "5.30.0"
     }
   }
 

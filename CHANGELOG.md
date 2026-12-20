@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.0.7](https://github.com/edgorman/blog.gorman.club/compare/v1.0.6...v1.0.7) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update backend-deps ([#390](https://github.com/edgorman/blog.gorman.club/issues/390)) ([9ae8e11](https://github.com/edgorman/blog.gorman.club/commit/9ae8e1145e6f8ee55845a6acbfabb039e52a97f0))
+
+
+### Miscellaneous Chores
+
+* **deps:** update ci-deps ([#386](https://github.com/edgorman/blog.gorman.club/issues/386)) ([c798748](https://github.com/edgorman/blog.gorman.club/commit/c7987483eaf9064ae0f328199fe034f7df74d615))
+* **deps:** update dependency go to v1.27.5 ([#391](https://github.com/edgorman/blog.gorman.club/issues/391)) ([d55be24](https://github.com/edgorman/blog.gorman.club/commit/d55be243b2611a5740d7446551545c0bcfb352d2))
+* **deps:** update dependency moon to v2.6.10 ([#387](https://github.com/edgorman/blog.gorman.club/issues/387)) ([2b8b004](https://github.com/edgorman/blog.gorman.club/commit/2b8b004b5996ddb5abde2d3d336f7068fdfc0cb0))
+* **deps:** update frontend-deps ([#388](https://github.com/edgorman/blog.gorman.club/issues/388)) ([e8b6ba5](https://github.com/edgorman/blog.gorman.club/commit/e8b6ba59f6aa485be7eeee6b2e1dfd1cc0393ea8))
+* **deps:** update infrastructure-deps ([#389](https://github.com/edgorman/blog.gorman.club/issues/389)) ([35f548f](https://github.com/edgorman/blog.gorman.club/commit/35f548febf3181cc239ec87eeb21f3f0a377e3b7))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#392](https://github.com/edgorman/blog.gorman.club/issues/392)) ([baa1abd](https://github.com/edgorman/blog.gorman.club/commit/baa1abd8fee75d997b86c136ac979c209f240ea9))
+
 ## [1.0.6](https://github.com/edgorman/blog.gorman.club/compare/v1.0.5...v1.0.6) (2026-12-01)
 
 

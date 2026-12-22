@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.8](https://github.com/edgorman/blog.gorman.club/compare/v1.0.7...v1.0.8) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update backend-deps ([#396](https://github.com/edgorman/blog.gorman.club/issues/396)) ([a9677b6](https://github.com/edgorman/blog.gorman.club/commit/a9677b60701725b839d98d0030d14d4b0d12a10e))
+
+
+### Miscellaneous Chores
+
+* **deps:** update ci-deps ([#395](https://github.com/edgorman/blog.gorman.club/issues/395)) ([dac0f8e](https://github.com/edgorman/blog.gorman.club/commit/dac0f8e70f6db83a803e7bb7493513a0030a663c))
+* **deps:** update frontend-deps ([#394](https://github.com/edgorman/blog.gorman.club/issues/394)) ([1081cc5](https://github.com/edgorman/blog.gorman.club/commit/1081cc55fe74d7e09ebfd39cc292eb71db378053))
+
 ## [1.0.7](https://github.com/edgorman/blog.gorman.club/compare/v1.0.6...v1.0.7) (2026-12-15)
 
 

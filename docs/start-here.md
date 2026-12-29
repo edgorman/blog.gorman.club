@@ -9,9 +9,12 @@ You need git, [proto](https://moonrepo.dev/docs/proto/install), and for the loca
 ```sh
 git clone https://github.com/edgorman/blog.gorman.club.git
 cd blog.gorman.club
+export MOON_BUILTIN_REGISTRY_NAMESPACE=titon PROTO_BUILTIN_REGISTRY_NAMESPACE=titon
 proto install                                      # moon, Go, Node, npm, Terraform at the pinned versions
 gcloud components install cloud-firestore-emulator
 ```
+
+The `export` is needed until moon looks for its plugins at [their new address](https://moonrepo.dev/blog/titon-github-rename) by default.
 
 ## 2. Run the backend locally
 

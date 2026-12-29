@@ -8,7 +8,7 @@ Versions used to live in several places: `bufbuild/buf-setup-action`'s `version:
 
 ## Decision
 
-The root `.prototools` pins `moon`, `go`, `node`, `npm`, `buf` and `terraform`, read by [proto](https://moonrepo.dev/proto) in CI (`moonrepo/setup-toolchain`) and locally (`proto install`). The `buf` and `terraform` plugins are pinned to a commit SHA; both verify checksums, so this pins where they're fetched from. `root:go-version-sync` fails CI if the `go` pin and `services/backend/go.mod` disagree; the Dockerfile's `golang` image moves with them (#123).
+The root `.prototools` pins `moon`, `go`, `node`, `npm`, `buf` and `terraform`, read by [proto](https://moonrepo.dev/proto) in CI (`titon/setup-toolchain`) and locally (`proto install`). The `buf` and `terraform` plugins are pinned to a commit SHA; both verify checksums, so this pins where they're fetched from. `root:go-version-sync` fails CI if the `go` pin and `services/backend/go.mod` disagree; the Dockerfile's `golang` image moves with them (#123).
 
 ## Consequences
 

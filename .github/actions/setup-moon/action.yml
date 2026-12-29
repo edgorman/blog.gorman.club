@@ -10,7 +10,14 @@ inputs:
 runs:
   using: "composite"
   steps:
-    - uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
+    # moon, and the proto 0.62.2 it installs, look for plugins at ghcr.io/moonrepo, which is gone since the
+    # project became titon. Remove once moon's defaults move (https://moonrepo.dev/blog/titon-github-rename).
+    - name: Use moon's renamed plugin registry
+      shell: bash
+      run: |
+        echo 'MOON_BUILTIN_REGISTRY_NAMESPACE=titon' >> "$GITHUB_ENV"
+        echo 'PROTO_BUILTIN_REGISTRY_NAMESPACE=titon' >> "$GITHUB_ENV"
+    - uses: titon/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
       with:
         auto-install: ${{ inputs.auto-install }}
         # The toolchain cache is disabled: restoring it loses the executable bit on proto's shim.
